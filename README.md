@@ -59,10 +59,11 @@ A full-stack campus lost-and-found web application built with MongoDB, Express.j
    Open `http://localhost:5173` in your browser.
 
 ## 7. Screenshots or Short Demonstration
-- Code0 Git Tree view: `docs/code0-git-tree.png`
-- Additional UI screenshots (Login/Register, Listings, Smart Matches, Activity Log) or a short screen-recording link can be attached in the submission email or linked here.
-- 
-
+- **Authentication & Role Selection UI:**
+  ![Lost & Found Auth UI](docs/auth-ui.png)
+- **Code0 Git Tree & Workspace View:**
+  ![Code0 Git Tree](docs/code0-git-tree.png)
+  
 ## 8. AI Development Experience
 Opened `mern_lost2found` in VS Code with `frigga.code0` and used its repository views (including Git Tree) alongside manual code, API, and UI checks. The Code0 chat agent could not execute on this machine because GitHub Copilot CLI was not installed on `PATH`, so all changes and security/matching assumptions were independently verified against live API responses, MongoDB records, and browser rendering.
 
